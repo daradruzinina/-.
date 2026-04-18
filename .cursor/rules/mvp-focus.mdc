@@ -1,0 +1,19 @@
+---
+description: MVP scope control rules
+alwaysApply: true
+---
+
+# MVP Focus Rules
+
+This project is currently in MVP stage.
+
+MVP rules:
+- Focus only on the core flow: search -> results -> selection -> navigation
+- Do not add personalization
+- Do not add authorization
+- Do not add favorites
+- Do not add social functionality
+- Do not suggest advanced features unless explicitly requested
+
+Before proposing anything new, check:
+"Is this necessary for MVP?"

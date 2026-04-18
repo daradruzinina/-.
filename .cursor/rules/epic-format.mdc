@@ -1,0 +1,27 @@
+---
+description: Epic structure and formatting rules
+alwaysApply: true
+---
+
+# Epic Format Rules
+
+All epics must be created using the template from:
+`docs/templates/epic_template.md`
+
+Each epic must include these sections:
+- Status
+- Summary
+- Problem
+- Goal
+- User Value
+- Scope
+- Out of Scope
+- Acceptance Criteria
+- Dependencies
+- Risks / Open Questions
+
+Rules:
+- Do not create epics without structure
+- Do not skip required sections
+- Keep epic descriptions clear and implementation-oriented
+- Epics should be large functional blocks, not tiny tasks

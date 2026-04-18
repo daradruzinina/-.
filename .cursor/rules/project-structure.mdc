@@ -1,0 +1,20 @@
+---
+description: Project structure and documentation rules
+alwaysApply: true
+---
+
+# Project Structure Rules
+
+All project documentation is stored in the `docs/` folder.
+
+Documentation structure:
+- `docs/concept/` — product concept, cjm, happy path
+- `docs/requirements/` — BRD and FRD/TRD
+- `docs/epics/` — all project epics
+- `docs/templates/` — templates for epics and tickets
+
+Rules:
+- Each epic must be stored in `docs/epics/`
+- One epic = one file
+- Do not create documentation files outside the approved structure unless explicitly requested
+- Reuse existing templates when creating new documentation
